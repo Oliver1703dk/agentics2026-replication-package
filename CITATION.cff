@@ -27,3 +27,23 @@ keywords:
 identifiers:
   - type: doi
     value: 10.5281/zenodo.22744262
+    description: "Replication package DOI (not paper DOI)"
+url: https://oalarsen.com/papers/nostr-agent/
+preferred-citation:
+  type: conference-paper
+  title: 'NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems'
+  authors:
+  - family-names: Larsen
+    given-names: Oliver Aleksander
+    orcid: https://orcid.org/0009-0003-6944-2560
+  - family-names: Moghaddam
+    given-names: Mahyar T.
+    orcid: https://orcid.org/0000-0001-5028-7546
+  year: 2026
+  collection-title: AGENTICS 2026 (IJCCI), AIPAA special session
+  status: in-press
+  url: https://oalarsen.com/papers/nostr-agent/
+  identifiers:
+  - type: url
+    value: https://arxiv.org/abs/2609.22944
+    description: arXiv
